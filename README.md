@@ -5,7 +5,7 @@
 # RedNavi
 
 **A native macOS display driver for AMD RDNA 3 GPUs.**
-Radeon RX 7800 XT, RX 7700 XT and RX 7600: native display, Vulkan through RADV, and Metal on top of it.
+Radeon RX 7800 XT, RX 7700 XT and RX 7600: native display, Vulkan through RADV, and Metal on top of it. This is a fork made for development of the driver so it works with the Radeon 740M
 
 [![Licence](https://img.shields.io/badge/LICENCE-GPL--3.0-a8123a?style=for-the-badge&labelColor=555)](LICENSE)
 [![Status](https://img.shields.io/badge/STATUS-EXPERIMENTAL-a8123a?style=for-the-badge&labelColor=555)](#)
